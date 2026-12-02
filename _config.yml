@@ -1,0 +1,3 @@
+# Publish the ownership verification directory without changing site rendering.
+include:
+  - .well-known
